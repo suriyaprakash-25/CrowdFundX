@@ -2,4 +2,8 @@ node_modules/
 dist/
 build/
 .DS_Store
-config.bat
+
+# environment files
+.env
+.env.*
+!.env.example
